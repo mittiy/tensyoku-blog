@@ -110,6 +110,10 @@ TEXTS = {
     "renzoku-kinmu-kisei-2026": ("連勤は13日まで?", "労働基準法の見直し議論と現場への影響"),
     "nenmatsu-musaigai-2026": ("年末年始の安全", "無災害運動 12/1〜1/15・建設と工場の事故"),
     "kojo-vs-kensetsu-rodo-jikan": ("工場vs建設", "残業・出勤日数・有給を統計で比較"),
+    "hellowork-nenmatsu-nenshi-2026": ("ハローワークの年末年始", "12月28日まで・1月4日から"),
+    "nenmatsu-nenshi-yasumi-2026": ("年末年始の休みはいつから?", "建設・工場 2026-2027"),
+    "hitorioyakata-nenmatsu-junbi-2026": ("一人親方が12月にやること", "確定申告の年内準備"),
+    "december-junbi-tokushu-2026": ("12月の準備特集2026", "休み・安全・お金・転職"),
 }
 
 

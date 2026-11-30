@@ -54,6 +54,30 @@ export default function HomePage() {
         </Link>
       </section>
 
+      {/* 季節の特集(時期が過ぎたら差し替え) */}
+      <section className="max-w-5xl mx-auto px-4 pt-6">
+        <Link
+          href="/blog/market/december-junbi-tokushu-2026"
+          className="group flex flex-col sm:flex-row items-start sm:items-center gap-4 rounded-2xl border-2 border-sky-200 bg-gradient-to-r from-sky-50 to-white p-5 sm:p-6 hover:border-sky-400 hover:shadow-md transition-all"
+        >
+          <div className="text-4xl">❄️</div>
+          <div className="min-w-0 flex-1">
+            <div className="inline-block bg-sky-600 text-white text-[11px] font-bold px-2 py-0.5 rounded-full mb-1.5">
+              特集
+            </div>
+            <h2 className="font-bold text-lg sm:text-xl text-gray-900 mb-1">
+              12月の準備特集2026
+            </h2>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              年末年始の休み、冬の現場の安全、年末調整・確定申告、1月からの転職準備まで。12月〜3月の大事な日付カレンダー付き。
+            </p>
+          </div>
+          <span className="shrink-0 text-sm font-semibold text-sky-700 group-hover:text-sky-800">
+            特集を見る →
+          </span>
+        </Link>
+      </section>
+
       {/* Guide banners */}
       <section className="max-w-5xl mx-auto px-4 pt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
         <Link
