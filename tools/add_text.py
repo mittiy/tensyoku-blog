@@ -114,6 +114,10 @@ TEXTS = {
     "nenmatsu-nenshi-yasumi-2026": ("年末年始の休みはいつから?", "建設・工場 2026-2027"),
     "hitorioyakata-nenmatsu-junbi-2026": ("一人親方が12月にやること", "確定申告の年内準備"),
     "december-junbi-tokushu-2026": ("12月の準備特集2026", "休み・安全・お金・転職"),
+    "report-2026-12": ("転職市場レポート", "2026年12月号"),
+    "shunto-2027-rengo-hoshin": ("2027年春闘は6%中心", "中小は月2万円以上が目安"),
+    "fuyu-bonus-2026-kojo-kensetsu": ("冬のボーナス2026", "製造業60.7万円の見通し・工場vs建設"),
+    "doboku-sagyoin-sekokan-roadmap": ("作業員から施工管理へ", "年収435万→488万→625万の道筋"),
 }
 
 
