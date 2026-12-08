@@ -56,6 +56,38 @@ export default function Footer() {
                   記事一覧
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/tedori"
+                  className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+                >
+                  手取り計算ツール
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/rirekisho"
+                  className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+                >
+                  履歴書かんたん作成
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/shikaku"
+                  className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+                >
+                  資格ガイド
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/nenshu"
+                  className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+                >
+                  年収ガイド
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

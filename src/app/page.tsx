@@ -54,6 +54,30 @@ export default function HomePage() {
         </Link>
       </section>
 
+      {/* 手取り計算CTA */}
+      <section className="max-w-5xl mx-auto px-4 pt-4">
+        <Link
+          href="/tedori"
+          className="group flex flex-col sm:flex-row items-start sm:items-center gap-4 rounded-2xl border-2 border-emerald-200 bg-gradient-to-r from-emerald-50 to-white p-5 sm:p-6 hover:border-emerald-400 hover:shadow-md transition-all"
+        >
+          <div className="text-4xl">💴</div>
+          <div className="min-w-0 flex-1">
+            <div className="inline-block bg-emerald-600 text-white text-[11px] font-bold px-2 py-0.5 rounded-full mb-1.5">
+              新ツール・2026年度対応
+            </div>
+            <h2 className="font-bold text-lg sm:text-xl text-gray-900 mb-1">
+              現場の手取り計算ツール
+            </h2>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              日給と出勤日数を入れるだけで手取りがわかる。残業・夜勤・雨で休んだ日・一人親方との比較にも対応。
+            </p>
+          </div>
+          <span className="shrink-0 text-sm font-semibold text-emerald-700 group-hover:text-emerald-800">
+            計算してみる →
+          </span>
+        </Link>
+      </section>
+
       {/* 季節の特集(時期が過ぎたら差し替え) */}
       <section className="max-w-5xl mx-auto px-4 pt-6">
         <Link

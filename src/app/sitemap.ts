@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/posts";
+import { AMOUNT_PAGES } from "@/lib/tedori";
 
 export const dynamic = "force-static";
 
@@ -22,6 +23,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/blog` },
     { url: `${BASE_URL}/shikaku` },
     { url: `${BASE_URL}/nenshu` },
+    { url: `${BASE_URL}/rirekisho` },
+    { url: `${BASE_URL}/tedori` },
+    { url: `${BASE_URL}/tedori/hitorioyakata` },
+    ...AMOUNT_PAGES.map((n) => ({ url: `${BASE_URL}/tedori/nikkyu-${n}` })),
     ...categories,
     ...posts,
   ];
