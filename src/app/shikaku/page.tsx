@@ -172,6 +172,13 @@ const SECTIONS: FieldSection[] = [
         articleHref: "/blog/factory/zousen-career",
         articleLabel: "造船の仕事（造船技能者）への転職ガイド",
       },
+      {
+        job: "めっき工（表面処理）",
+        first: "不要（入社後に3級めっき技能士）",
+        stepUp: "1級・特級めっき技能士／特定化学物質作業主任者／有機溶剤作業主任者／公害防止管理者（水質）",
+        articleHref: "/blog/factory/mekki-career",
+        articleLabel: "めっき工への転職ガイド",
+      },
     ],
   },
   {

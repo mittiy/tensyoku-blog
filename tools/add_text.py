@@ -10,6 +10,10 @@ ORANGE = (249, 115, 22)
 
 # slug: (メインキャッチ, サブテキスト)
 TEXTS = {
+    "maikin-2026-10-kensetsu-seizou": ("10月の給料 工場vs建設", "建設39.6万・製造36.3万円"),
+    "kensetsu-jinzai-package-2026": ("建設人材パッケージ決定", "現場で働く人はどう変わる?"),
+    "ooyuki-genba-chushi-nitto": ("大雪で現場中止、日当は?", "休業手当と冬の収入の守り方"),
+    "mekki-career": ("めっき工の仕事", "年収448万円・資格で上がる"),
     "job-beginners-guide": ("工場転職 完全ガイド", "未経験からの第一歩"),
     "semiconductor-career": ("半導体工場で働く", "成長産業で稼ぐ"),
     "kikanko-guide": ("期間工で貯める", "満了金という武器"),
