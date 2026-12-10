@@ -118,3 +118,5 @@ tags: [土木, 施工管理, 重機オペレーター, キャリアアップ, �
 ---
 
 **出典・参考(2026年12月3日時点)**: [厚生労働省 job tag「建設・土木作業員」](https://shigoto.mhlw.go.jp/User/Occupation/Detail/32)、[厚生労働省 job tag「建設機械オペレーター」](https://shigoto.mhlw.go.jp/User/Occupation/Detail/31)、[厚生労働省 job tag「土木施工管理技術者」](https://shigoto.mhlw.go.jp/User/Occupation/Detail/23)(いずれも令和7年賃金構造基本統計調査・令和7年度ハローワーク求人統計を加工した値、2026年12月3日確認)、[厚生労働省 建設キャリアアップ「車両系建設機械運転技能講習」](https://kensetsu-welcome.mhlw.go.jp/license/detail003)、[国土交通省「技術検定制度の見直し」資料](https://www.mlit.go.jp/report/press/content/001707652.pdf)。受検資格・講習の内容は変わることがあるため、最新情報は全国建設研修センターの受検の手引や各教習機関でご確認ください。
+
+資格の取り方・費用・年収への効き方は、[車両系建設機械(整地等)](/shikaku/sharyokei)・[職長教育](/shikaku/shokucho)・[2級施工管理技士](/shikaku/sekokan2)のページにまとめています。ほかの資格は[工場・建設・土木の資格一覧](/shikaku)へ。

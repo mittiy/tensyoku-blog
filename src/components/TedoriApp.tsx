@@ -217,7 +217,7 @@ export default function TedoriApp({ initialTab = "employee", initialDaily }: { i
               onClick={() => setShowDetail((s) => !s)}
               className="w-full text-left text-sm font-semibold text-orange-700 bg-orange-50 border border-orange-200 rounded-lg px-4 py-2.5 hover:bg-orange-100"
             >
-              {showDetail ? "▲" : "▼"} 残業・夜勤・休日出勤・都道府県などを入れる
+              {showDetail ? "▲" : "▼"} 残業・夜勤・資格手当・都道府県などを入れる
             </button>
 
             {showDetail && (
@@ -230,6 +230,7 @@ export default function TedoriApp({ initialTab = "employee", initialDaily }: { i
                   <NumberField label="法定休日の出勤" value={emp.holidayDays} onChange={(v) => setE("holidayDays", v)} step={1} max={10} unit="日" hint="1.35倍で計算" />
                   <NumberField label="1日の所定労働" value={emp.hoursPerDay} onChange={(v) => setE("hoursPerDay", v)} step={0.5} min={1} max={12} unit="時間" hint="割増の時給計算に使う" />
                 </div>
+                <NumberField label="資格手当などの手当(月)" value={emp.allowance ?? 0} onChange={(v) => setE("allowance", v)} step={1000} max={300000} hint="資格手当・職長手当など。税金と社会保険料がかかる手当" />
                 <NumberField label="通勤手当(月)" value={emp.commute} onChange={(v) => setE("commute", v)} step={1000} max={150000} hint="所得税はかからないが、社会保険料と雇用保険料の計算には入る" />
                 <div className="grid grid-cols-2 gap-3">
                   <Select
@@ -284,6 +285,7 @@ export default function TedoriApp({ initialTab = "employee", initialDaily }: { i
               <Row label="残業代" value={er.overtime} />
               <Row label="深夜割増" value={er.night} />
               <Row label="休日出勤" value={er.holiday} />
+              <Row label="資格手当など" value={er.allowance} />
               <Row label="通勤手当" value={emp.commute} />
               <Row label="総支給" value={er.gross} strong />
               <Row label={emp.shaho ? "健康保険" : "国民健康保険(概算)"} value={er.health} minus />

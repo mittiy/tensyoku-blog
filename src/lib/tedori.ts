@@ -125,6 +125,7 @@ export type EmployeeInput = {
   nightHours: number; // 月の深夜時間(22〜5時。+0.25倍)
   holidayDays: number; // 月の法定休日出勤(1.35倍)
   commute: number; // 月の通勤手当(非課税)
+  allowance?: number; // 資格手当などの手当(月、課税)
   pref: string; // 都道府県("全国平均"可)
   age: AgeGroup;
   industry: Industry;
@@ -138,6 +139,7 @@ export type EmployeeResult = {
   overtime: number;
   night: number;
   holiday: number;
+  allowance: number;
   gross: number; // 総支給(通勤手当込み)
   health: number;
   kaigo: number;
@@ -182,7 +184,8 @@ export function calcEmployee(i: EmployeeInput): EmployeeResult {
   const overtime = Math.round(hourly * 1.25 * i.overtimeHours);
   const night = Math.round(hourly * 0.25 * i.nightHours);
   const holiday = Math.round(i.dailyWage * 1.35 * i.holidayDays);
-  const taxablePay = base + overtime + night + holiday;
+  const allowance = i.allowance ?? 0;
+  const taxablePay = base + overtime + night + holiday + allowance;
   const gross = taxablePay + i.commute;
 
   let health = 0, kaigo = 0, kodomo = 0, pension = 0, socialTotal: number;
@@ -220,7 +223,7 @@ export function calcEmployee(i: EmployeeInput): EmployeeResult {
 
   const net = gross - socialTotal - incomeTax - residentTax;
   return {
-    hourly, base, overtime, night, holiday, gross,
+    hourly, base, overtime, night, holiday, allowance, gross,
     health, kaigo, kodomo, pension, koyo, socialTotal,
     incomeTax, residentTax, net,
     netAnnual: net * 12,
@@ -329,3 +332,15 @@ export const man = (n: number) => `${(Math.round(n / 1000) / 10).toLocaleString(
 // 金額別ページの対象(日給8,000円〜25,000円)
 export const AMOUNT_PAGES = Array.from({ length: 18 }, (_, k) => 8000 + k * 1000);
 export const amountLabel = (n: number) => `${n.toLocaleString("ja-JP")}円`;
+
+// 手当が月X円増えたときの、年間の手取りの増え方の目安。
+// 社会保険料は等級で段差があり、基準の給料しだいで増え方がぶれるため、日給1万〜2万円(月22日)の会社員で平均した値を返す
+export function allowanceNetGain(monthly: number, base: Partial<EmployeeInput> = {}): number {
+  let sum = 0, n = 0;
+  for (let w = 10000; w <= 20000; w += 250) {
+    const b = { ...DEFAULT_EMPLOYEE, ...base, dailyWage: w };
+    sum += calcEmployee({ ...b, allowance: monthly }).netAnnual - calcEmployee(b).netAnnual;
+    n++;
+  }
+  return Math.round(sum / n / 100) * 100;
+}

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/posts";
 import { AMOUNT_PAGES } from "@/lib/tedori";
+import { CERTS } from "@/lib/shikaku";
 
 export const dynamic = "force-static";
 
@@ -22,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE_URL },
     { url: `${BASE_URL}/blog` },
     { url: `${BASE_URL}/shikaku` },
+    ...CERTS.map((c) => ({ url: `${BASE_URL}/shikaku/${c.slug}` })),
     { url: `${BASE_URL}/nenshu` },
     { url: `${BASE_URL}/rirekisho` },
     { url: `${BASE_URL}/tedori` },
