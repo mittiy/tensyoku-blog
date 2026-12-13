@@ -88,6 +88,14 @@ export default function Footer() {
                   年収ガイド
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/privacy"
+                  className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+                >
+                  プライバシーポリシー
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

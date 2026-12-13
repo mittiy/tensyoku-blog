@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE_URL },
     { url: `${BASE_URL}/blog` },
     { url: `${BASE_URL}/shikaku` },
+    { url: `${BASE_URL}/privacy` },
     ...CERTS.map((c) => ({ url: `${BASE_URL}/shikaku/${c.slug}` })),
     { url: `${BASE_URL}/nenshu` },
     { url: `${BASE_URL}/rirekisho` },

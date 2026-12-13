@@ -122,6 +122,9 @@ TEXTS = {
     "shunto-2027-rengo-hoshin": ("2027年春闘は6%中心", "中小は月2万円以上が目安"),
     "fuyu-bonus-2026-kojo-kensetsu": ("冬のボーナス2026", "製造業60.7万円の見通し・工場vs建設"),
     "doboku-sagyoin-sekokan-roadmap": ("作業員から施工管理へ", "年収435万→488万→625万の道筋"),
+    "nenmatsu-nenshi-shukkin-kyuryo-2026": ("正月出勤の給料はいくら増える?", "割増35%・25%と年末年始手当"),
+    "nikkyu-nenmatsu-nenshi-kyuryo-2027": ("日給制は年末年始で給料が減る?", "2026-2027の稼働日で試算"),
+    "shogatsu-ake-taishoku-2027": ("正月明けに辞めたいと思ったら", "1月に伝える手順と損しない時期"),
 }
 
 

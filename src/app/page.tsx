@@ -90,10 +90,10 @@ export default function HomePage() {
               特集
             </div>
             <h2 className="font-bold text-lg sm:text-xl text-gray-900 mb-1">
-              12月の準備特集2026
+              12月・年末年始特集2026
             </h2>
             <p className="text-sm text-gray-600 leading-relaxed">
-              年末年始の休み、冬の現場の安全、年末調整・確定申告、1月からの転職準備まで。12月〜3月の大事な日付カレンダー付き。
+              年末年始の休み、正月に出勤した日の割増、日給制の1月の給料、正月明けの退職まで。冬の現場の安全・年末調整・1月からの転職準備と、12月〜3月の日付カレンダー付き。
             </p>
           </div>
           <span className="shrink-0 text-sm font-semibold text-sky-700 group-hover:text-sky-800">
