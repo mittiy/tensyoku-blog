@@ -8,5 +8,13 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
     "run_worker_first": true
-  }
+  },
+  // お問い合わせフォームの送信(Cloudflare Email Routing)。宛先は認証済みのこのアドレスに固定
+  "send_email": [
+    {
+      "name": "CONTACT_EMAIL",
+      "destination_address": "genbatensyoku@wisterias.tech",
+      "allowed_sender_addresses": ["form@genba-tensyoku.com"]
+    }
+  ]
 }

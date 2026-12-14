@@ -90,6 +90,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/contact"
+                  className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+                >
+                  お問い合わせ
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/privacy"
                   className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
                 >
