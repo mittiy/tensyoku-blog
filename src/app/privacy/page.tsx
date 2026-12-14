@@ -19,6 +19,9 @@ export default function PrivacyPage() {
         <Link href="/contact" className="text-orange-700 underline">お問い合わせフォーム</Link>
         では、お名前(任意)、メールアドレス、お問い合わせ内容を受け取ります。これらはお問い合わせへの回答と、記事の訂正・改善のためだけに使い、法令に基づく場合を除いて第三者に提供しません。送信内容はメールで当サイトの運営者に届き、回答が終わった後も必要な期間保管します。
       </p>
+      <p className="mt-2">
+        迷惑な自動送信を防ぐため、お問い合わせフォームでは Cloudflare Turnstile を利用しています。人による送信かを判定するために、ブラウザや端末の情報が Cloudflare に送られます(Cloudflare のプライバシーポリシーに従って扱われます)。
+      </p>
 
       <h2 className={H2}>2. ツールに入力した内容</h2>
       <p>
@@ -50,7 +53,7 @@ export default function PrivacyPage() {
       <h2 className={H2}>6. 改定</h2>
       <p>このポリシーは、必要に応じて内容を見直し、このページで公開します。</p>
 
-      <p className="mt-8 text-sm text-gray-500">制定日: 2026年12月13日 / 改定日: 2026年12月14日(広告・アフィリエイトの項目を追加)</p>
+      <p className="mt-8 text-sm text-gray-500">制定日: 2026年12月13日 / 改定日: 2026年12月14日(広告・アフィリエイト、迷惑送信対策の項目を追加)</p>
     </div>
   );
 }

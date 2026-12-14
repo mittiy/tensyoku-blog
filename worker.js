@@ -19,6 +19,29 @@ function json(body, status = 200) {
   });
 }
 
+// Cloudflare Turnstile の確認。シークレットは wrangler secret の TURNSTILE_SECRET_KEY(未設定なら確認を飛ばす)
+async function verifyTurnstile(token, request, env) {
+  if (!env.TURNSTILE_SECRET_KEY) {
+    console.log("TURNSTILE_SECRET_KEY is not set; skipping verification");
+    return true;
+  }
+  if (!token) return false;
+  const form = new FormData();
+  form.append("secret", env.TURNSTILE_SECRET_KEY);
+  form.append("response", String(token).slice(0, 2048));
+  const ip = request.headers.get("CF-Connecting-IP");
+  if (ip) form.append("remoteip", ip);
+  try {
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body: form });
+    const out = await res.json();
+    if (!out.success) console.log("turnstile failed", JSON.stringify(out["error-codes"] || []));
+    return out.success === true;
+  } catch (e) {
+    console.log("turnstile verify error", e && e.message);
+    return false;
+  }
+}
+
 const clean = (v, max) => String(v ?? "").replace(/\r\n?/g, "\n").trim().slice(0, max);
 
 async function handleContact(request, env) {
@@ -35,6 +58,9 @@ async function handleContact(request, env) {
   }
   // ボット対策: 見えない欄が埋まっている/画面を開いてすぐの送信は、成功を装って捨てる
   if (clean(body.website, 200) || Number(body.elapsed) < 3000) return json({ ok: true });
+  if (!(await verifyTurnstile(body.turnstileToken, request, env))) {
+    return json({ ok: false, error: "確認(Turnstile)が済んでいません。チェックが表示されている場合は完了させてから、もう一度送信してください。" }, 400);
+  }
 
   const name = clean(body.name, 50).replace(/\n/g, " ");
   const email = clean(body.email, 200);

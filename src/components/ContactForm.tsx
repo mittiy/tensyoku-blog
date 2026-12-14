@@ -1,16 +1,76 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 const TOPICS = ["記事の内容について(誤り・古い情報など)", "ツール(手取り計算・履歴書)について", "記事のテーマのリクエスト", "掲載・取材・広告のご相談", "その他"];
 
 type State = "idle" | "sending" | "done" | "error";
 
+// Cloudflare Turnstile(ボット対策)。サイトキーは公開してよい値。
+// localhost では Cloudflare のテスト用キー(必ず通る)を使う
+const TURNSTILE_SITE_KEY = "0x4AAAAAAGuojLno5xcT2C9P";
+const TURNSTILE_TEST_KEY = "1x00000000000000000000AA";
+const TURNSTILE_SRC = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+
+type Turnstile = {
+  render: (el: HTMLElement, opts: Record<string, unknown>) => string;
+  reset: (id?: string) => void;
+  remove: (id: string) => void;
+};
+declare global {
+  interface Window {
+    turnstile?: Turnstile;
+  }
+}
+
+function loadTurnstile(): Promise<Turnstile> {
+  if (window.turnstile) return Promise.resolve(window.turnstile);
+  return new Promise((resolve, reject) => {
+    let script = document.querySelector<HTMLScriptElement>(`script[src="${TURNSTILE_SRC}"]`);
+    if (!script) {
+      script = document.createElement("script");
+      script.src = TURNSTILE_SRC;
+      script.async = true;
+      document.head.appendChild(script);
+    }
+    script.addEventListener("load", () => (window.turnstile ? resolve(window.turnstile) : reject(new Error("turnstile"))));
+    script.addEventListener("error", () => reject(new Error("turnstile")));
+  });
+}
+
 export default function ContactForm() {
   const [state, setState] = useState<State>("idle");
   const [error, setError] = useState("");
   const startedAt = useRef(Date.now());
+  const widgetBox = useRef<HTMLDivElement>(null);
+  const widgetId = useRef<string | null>(null);
+  const [token, setToken] = useState("");
+
+  useEffect(() => {
+    let cancelled = false;
+    const isLocal = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+    loadTurnstile()
+      .then((ts) => {
+        if (cancelled || !widgetBox.current || widgetId.current) return;
+        widgetId.current = ts.render(widgetBox.current, {
+          sitekey: isLocal ? TURNSTILE_TEST_KEY : TURNSTILE_SITE_KEY,
+          language: "ja",
+          action: "contact",
+          callback: (t: string) => setToken(t),
+          "expired-callback": () => setToken(""),
+          "error-callback": () => setToken(""),
+        });
+      })
+      .catch(() => {
+        // 読み込めなくても送信はサーバー側で判定する(広告ブロッカー等で失敗した場合のメッセージは送信時に出す)
+      });
+    return () => {
+      cancelled = true;
+      if (widgetId.current && window.turnstile) window.turnstile.remove(widgetId.current);
+      widgetId.current = null;
+    };
+  }, []);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -27,7 +87,7 @@ export default function ContactForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, elapsed: Date.now() - startedAt.current }),
+        body: JSON.stringify({ ...data, turnstileToken: token, elapsed: Date.now() - startedAt.current }),
       });
       const json = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
       if (!res.ok || !json.ok) throw new Error(json.error || "送信できませんでした。時間をおいてもう一度お試しください。");
@@ -36,6 +96,9 @@ export default function ContactForm() {
     } catch (err) {
       setError(err instanceof Error ? err.message : "送信できませんでした。");
       setState("error");
+      // 確認のトークンは1回しか使えないので、失敗したら取り直す
+      setToken("");
+      if (widgetId.current && window.turnstile) window.turnstile.reset(widgetId.current);
     }
   }
 
@@ -113,6 +176,10 @@ export default function ContactForm() {
           に同意して送信します
         </span>
       </label>
+      <div>
+        <div ref={widgetBox} className="min-h-[65px]" />
+        <p className="text-xs text-gray-500 mt-1">迷惑な自動送信を防ぐため、Cloudflare Turnstile で確認しています。</p>
+      </div>
       {state === "error" && <p className="rounded-lg bg-red-50 border border-red-200 px-3 py-2 text-sm text-red-700">{error}</p>}
       <button
         type="submit"
