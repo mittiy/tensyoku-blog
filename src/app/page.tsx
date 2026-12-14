@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getAllPosts, CATEGORY_LABELS, CATEGORY_COLORS } from "@/lib/posts";
 import HeroCarousel from "@/components/HeroCarousel";
+import SectionBanner from "@/components/SectionBanner";
 
 const CATEGORY_THUMBS = {
   factory: { icon: "🏭", gradient: "from-blue-100 to-blue-200" },
@@ -142,7 +143,12 @@ export default function HomePage() {
 
       {/* Category cards */}
       <section className="max-w-5xl mx-auto px-4 py-12">
-        <h2 className="text-xl font-bold text-gray-900 mb-6">カテゴリーから探す</h2>
+        <SectionBanner
+          image="/images/sections/section-category.jpg"
+          position="50% 70%"
+          title="カテゴリーから探す"
+          sub="工場・建設業・土木・転職市場の4つの分野から記事を探せます"
+        />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {(
             [
@@ -197,7 +203,12 @@ export default function HomePage() {
 
       {/* Latest posts */}
       <section className="max-w-5xl mx-auto px-4 pb-16">
-        <h2 className="text-xl font-bold text-gray-900 mb-6">最新記事</h2>
+        <SectionBanner
+          image="/images/sections/section-latest.jpg"
+          position="50% 75%"
+          title="最新記事"
+          sub="統計の発表や制度の変更、季節の話題を毎週お届けしています"
+        />
         {latestPosts.length === 0 ? (
           <p className="text-gray-500 text-center py-12">
             記事がまだありません。
