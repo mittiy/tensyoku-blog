@@ -5,6 +5,8 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { getAllSlugs, getPostBySlug } from "@/lib/posts";
 import CategoryBadge from "@/components/CategoryBadge";
+import { AffiliateLink, MdxLink, PrNotice } from "@/components/Affiliate";
+import { hasAffiliateLinks } from "@/lib/affiliate";
 
 type Props = {
   params: Promise<{ category: string; slug: string }>;
@@ -39,6 +41,7 @@ export default async function BlogPostPage({ params }: Props) {
   const { category, slug } = await params;
   const post = getPostBySlug(category, slug);
   if (!post) notFound();
+  const isPr = post.pr === true || hasAffiliateLinks(post.content);
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-10">
@@ -54,6 +57,8 @@ export default async function BlogPostPage({ params }: Props) {
         <span>/</span>
         <span className="text-gray-600 truncate">{post.title}</span>
       </nav>
+
+      {isPr && <PrNotice />}
 
       {/* Article header */}
       <header className="mb-8">
@@ -95,6 +100,7 @@ export default async function BlogPostPage({ params }: Props) {
         <MDXRemote
           source={post.content}
           options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+          components={{ a: MdxLink, AffiliateLink }}
         />
       </article>
 

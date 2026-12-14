@@ -104,6 +104,14 @@ export default function Footer() {
                   プライバシーポリシー
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/ad-policy"
+                  className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+                >
+                  広告の扱いについて
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

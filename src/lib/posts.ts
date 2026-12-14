@@ -11,6 +11,8 @@ export type PostFrontmatter = {
   category: "factory" | "construction" | "civil" | "market";
   tags: string[];
   coverImage?: string;
+  /** 広告を含む記事。リンクから自動判定もするので、リンク無しで紹介する記事だけ true にする */
+  pr?: boolean;
 };
 
 export type Post = PostFrontmatter & {
