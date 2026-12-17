@@ -125,6 +125,10 @@ TEXTS = {
     "nenmatsu-nenshi-shukkin-kyuryo-2026": ("正月出勤の給料はいくら増える?", "割増35%・25%と年末年始手当"),
     "nikkyu-nenmatsu-nenshi-kyuryo-2027": ("日給制は年末年始で給料が減る?", "2026-2027の稼働日で試算"),
     "shogatsu-ake-taishoku-2027": ("正月明けに辞めたいと思ったら", "1月に伝える手順と損しない時期"),
+    "tankan-2026-12-hitode-busoku": ("建設の人手不足は全業種最大-63", "日銀短観12月で見る工場と現場"),
+    "gensen-choshu-2027-kyuryo": ("1月から給料の天引きが変わる", "防衛特別所得税と令和9年分の税額表"),
+    "fuyu-genba-co-chudoku-2027": ("冬の現場の一酸化炭素中毒", "発電機・ヒーター・練炭の注意点"),
+    "kojo-vs-kensetsu-nenrei-chingin": ("工場と建設、年齢で給料はどう違う?", "20代〜60代の月給を比較"),
 }
 
 
