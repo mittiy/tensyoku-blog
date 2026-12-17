@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!c) return {};
   const fee = minFee(c);
   return {
+    alternates: { canonical: `/shikaku/${c.slug}` },
     title: titleOf(c),
     description: `${c.name}の取り方を整理。${c.hours ? `講習は${c.hours}` : c.exam?.who ?? ""}${c.courses ? `、受講料は${c.courses[0].fee.toLocaleString()}円(教習機関の例)${fee && fee < c.courses[0].fee ? `、免許などがあれば${fee.toLocaleString()}円のコースも` : ""}` : ""}。できる仕事、資格手当の目安、関係する職種の平均年収(公的統計)、安く取る方法まで。`,
   };

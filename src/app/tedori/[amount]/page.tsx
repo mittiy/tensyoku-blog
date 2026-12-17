@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const r = calcEmployee({ ...DEFAULT_EMPLOYEE, dailyWage: n });
   const label = amountLabel(n);
   return {
+    alternates: { canonical: `/tedori/${(await params).amount}` },
     title: `日給${label}の手取りはいくら?月15〜26日の早見表【2026年度】`,
     description: `日給${label}で月22日働くと総支給${yen(r.gross)}、手取りは約${yen(r.net)}(年間 約${man(r.netAnnual)})。出勤日数別の手取り早見表、残業・夜勤の単価、雨で休んだときの減り方、一人親方との比較まで2026年度の料率で計算しています。`,
   };

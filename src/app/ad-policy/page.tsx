@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/ad-policy" },
   title: "広告の扱いについて(PR表記)",
   description: "工場・建設・土木 転職ナビの広告・アフィリエイトの扱い、PR表記のルール、紹介するサービスの選び方です。",
 };

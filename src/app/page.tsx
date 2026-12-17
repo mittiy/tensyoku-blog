@@ -1,7 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllPosts, CATEGORY_LABELS, CATEGORY_COLORS } from "@/lib/posts";
 import HeroCarousel from "@/components/HeroCarousel";
 import SectionBanner from "@/components/SectionBanner";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const CATEGORY_THUMBS = {
   factory: { icon: "🏭", gradient: "from-blue-100 to-blue-200" },

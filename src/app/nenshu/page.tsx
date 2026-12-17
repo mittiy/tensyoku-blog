@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/nenshu" },
   title: "スキル・資格別の年収まとめ【総集編】",
   description:
     "工場・建設・土木の職種とスキル・資格別の年収を、求人データと公的統計をもとに一覧化。資格手当の相場と年収を上げる3つの戦略も解説する保存版ガイドです。",

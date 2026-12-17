@@ -13,6 +13,7 @@ import {
 } from "@/lib/tedori";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tedori/hitorioyakata" },
   title: "一人親方の手取り計算｜会社員と比べて日当いくら必要?【2026年度】",
   description:
     "一人親方の日当・稼働日数・経費から、国保・国民年金・所得税・住民税・個人事業税を引いた手取りを計算。同じ日当で雇われた場合との差と、会社員と同じ手取りになる日当もわかります。月の売上30万〜100万円の手取り早見表つき。",

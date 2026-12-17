@@ -5,6 +5,7 @@ import { TedoriSources, AmountLinks, Faq } from "@/components/TedoriParts";
 import { AMOUNT_PAGES, DEFAULT_EMPLOYEE, amountLabel, calcEmployee, yen, man } from "@/lib/tedori";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tedori" },
   title: "現場の手取り計算ツール｜日給×出勤日数で手取りがすぐわかる【2026年度】",
   description:
     "日給と出勤日数を入れるだけで、社会保険料・雇用保険・所得税・住民税を引いた手取りを計算。残業・夜勤・休日出勤の割増、雨で休んだときの減り方、一人親方との比較にも対応。2026年度(令和8年度)の料率で計算する無料ツールです。",

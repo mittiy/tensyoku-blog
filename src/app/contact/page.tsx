@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "お問い合わせ",
   description: "工場・建設・土木 転職ナビへのお問い合わせフォームです。記事の誤りのご指摘、ツールの不具合、記事テーマのリクエスト、掲載のご相談などはこちらから。",
 };

@@ -106,8 +106,11 @@ async function handleContact(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (REDIRECT_HOSTS.includes(url.hostname)) {
-      url.hostname = CANONICAL_HOST;
+    // http:// と旧ホストは https://genba-tensyoku.com へ恒久リダイレクト(検索エンジンの評価を1つのURLにまとめる)
+    const isRedirectHost = REDIRECT_HOSTS.includes(url.hostname);
+    if (isRedirectHost || (url.protocol === "http:" && url.hostname === CANONICAL_HOST)) {
+      url.protocol = "https:";
+      if (isRedirectHost) url.hostname = CANONICAL_HOST;
       return Response.redirect(url.toString(), 301);
     }
     if (url.pathname === "/api/contact") return handleContact(request, env);

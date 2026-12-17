@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "プライバシーポリシー",
   description: "工場・建設・土木 転職ナビのプライバシーポリシー(個人情報の取り扱い、アクセス解析、ツールの入力内容、広告・アフィリエイトの扱い)です。",
 };

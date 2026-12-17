@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPostBySlug(category, slug);
   if (!post) return {};
   return {
+    alternates: { canonical: `/blog/${category}/${slug}` },
     title: post.title,
     description: post.excerpt,
     openGraph: post.coverImage

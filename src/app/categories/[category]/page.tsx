@@ -42,6 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   const cat = category as PostFrontmatter["category"];
   return {
+    alternates: { canonical: `/categories/${cat}` },
     title: CATEGORY_TITLES[cat],
     description: CATEGORY_DESCRIPTIONS[cat],
   };

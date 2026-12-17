@@ -6,6 +6,7 @@ import { CertText, CheapWays, JobBars, TypeBadges } from "@/components/ShikakuPa
 import { Faq } from "@/components/TedoriParts";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/shikaku" },
   title: "工場・建設・土木の資格一覧｜職種別に最初に取る資格と費用・年収への効き方【2026年】",
   description:
     "工場・製造業・建設・土木の資格を職種別に一覧で整理。最初に取る資格とステップアップ資格、講習の日数・受講料(2026年)、資格手当の目安、資格で目指せる職種の平均年収(公的統計)までまとめた保存版ガイドです。",

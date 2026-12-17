@@ -4,6 +4,7 @@ import PostCard from "@/components/PostCard";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog" },
   title: "記事一覧",
   description: "工場・建設業・土木業界の転職情報記事一覧",
 };
