@@ -67,7 +67,7 @@ tags: [年末年始, 休み, 建設業, 工場]
 - 年間休日が多い職場を選ぶ: 求人票の「年間休日」で比べる(120日以上は完全週休2日+祝日がほぼ休みの水準)
 - 屋内中心・一斉休業の職場を選ぶ: [ビル設備管理](/blog/construction/building-mente-career)や、一斉休業する工場など
 
-年末年始の休みを使った転職準備は[年末年始は転職準備のチャンス](/blog/market/nenmatsu-nenshi-tensyoku-2027)へ。
+年末年始の休みを使った転職準備は[年末年始は転職準備のチャンス](/blog/market/nenmatsu-nenshi-tensyoku-2027)へ。休みの間に短期で働きたい人は、[年末年始の短期バイトの探し方](/blog/market/nenmatsu-nenshi-tanki-baito-2026)と[工場・倉庫・現場の短期の仕事7つ](/blog/factory/nenmatsu-nenshi-tanki-shigoto-2026)をどうぞ。
 
 ## よくある質問
 

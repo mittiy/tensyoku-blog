@@ -99,7 +99,7 @@ export default function HomePage() {
               12月・年末年始特集2026
             </h2>
             <p className="text-sm text-gray-600 leading-relaxed">
-              年末年始の休み、正月に出勤した日の割増、日給制の1月の給料、正月明けの退職まで。冬の現場の安全・年末調整・1月からの転職準備と、12月〜3月の日付カレンダー付き。
+              年末年始の休み、正月に出勤した日の割増、日給制の1月の給料、短期バイトの探し方と税金まで。冬の現場の安全・年末調整・1月からの転職準備と、12月〜3月の日付カレンダー付き。
             </p>
           </div>
           <span className="shrink-0 text-sm font-semibold text-sky-700 group-hover:text-sky-800">
