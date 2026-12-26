@@ -2,7 +2,7 @@
 """ChatGPTで写真を作れないときの代替サムネ(背景だけ)を作る。文字はこの後 add_text.py で入れる。
 
 使い方: python tools/make_fallback_thumb.py <slug> <category>
-category: factory | construction | civil | market
+category: factory | construction | civil | driver | market
 """
 from PIL import Image, ImageDraw, ImageFont
 import os, sys
@@ -15,6 +15,7 @@ THEMES = {
     "factory": ((30, 64, 175), (96, 165, 250), "工場・製造業"),
     "construction": ((194, 65, 12), (251, 146, 60), "建設業"),
     "civil": ((21, 128, 61), (74, 222, 128), "土木"),
+    "driver": ((15, 118, 110), (94, 234, 212), "ドライバー"),
     "market": ((88, 28, 135), (192, 132, 252), "転職市場"),
 }
 
@@ -50,5 +51,5 @@ def make(slug, category):
 
 if __name__ == "__main__":
     if len(sys.argv) != 3 or sys.argv[2] not in THEMES:
-        sys.exit("usage: make_fallback_thumb.py <slug> <factory|construction|civil|market>")
+        sys.exit("usage: make_fallback_thumb.py <slug> <factory|construction|civil|driver|market>")
     print(make(sys.argv[1], sys.argv[2]))

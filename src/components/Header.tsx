@@ -1,17 +1,10 @@
 import Link from "next/link";
-import { CATEGORY_LABELS, type PostFrontmatter } from "@/lib/posts";
-
-const CATEGORY_ICONS: Record<PostFrontmatter["category"], string> = {
-  factory: "🏭",
-  construction: "🏗️",
-  civil: "🚧",
-  market: "📈",
-};
+import { CATEGORY_LABELS } from "@/lib/posts";
 
 export default function Header() {
   return (
     <header className="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-sm">
-      <div className="max-w-5xl mx-auto px-3 sm:px-4">
+      <div className="max-w-5xl xl:max-w-7xl mx-auto px-3 sm:px-4">
         <div className="flex items-center justify-between gap-2 h-16">
           <Link href="/" className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0 min-w-0">
             <span className="text-xl sm:text-2xl">🏗️</span>
@@ -61,13 +54,12 @@ export default function Header() {
               <span aria-hidden className="hidden sm:inline">💰</span>
               年収<span className="hidden sm:inline">ガイド</span>
             </Link>
-            {(["factory", "construction", "civil", "market"] as const).map((cat) => (
+            {(["factory", "construction", "civil", "driver", "market"] as const).map((cat) => (
               <Link
                 key={cat}
                 href={`/categories/${cat}`}
-                className="hidden xl:flex items-center gap-1.5 px-3.5 py-1.5 text-sm font-medium whitespace-nowrap text-gray-600 bg-white border border-gray-200 rounded-full hover:text-orange-600 hover:border-orange-300 hover:bg-orange-50 hover:shadow-sm transition-all"
+                className="hidden xl:flex items-center px-2.5 py-1.5 text-sm font-medium whitespace-nowrap text-gray-600 bg-white border border-gray-200 rounded-full hover:text-orange-600 hover:border-orange-300 hover:bg-orange-50 hover:shadow-sm transition-all"
               >
-                <span aria-hidden>{CATEGORY_ICONS[cat]}</span>
                 {CATEGORY_LABELS[cat]}
               </Link>
             ))}

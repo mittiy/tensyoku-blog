@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const categories: MetadataRoute.Sitemap = (
-    ["factory", "construction", "civil", "market"] as const
+    ["factory", "construction", "civil", "driver", "market"] as const
   ).map((cat) => ({
     url: `${BASE_URL}/categories/${cat}`,
   }));

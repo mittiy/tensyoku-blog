@@ -13,6 +13,7 @@ const VALID_CATEGORIES: PostFrontmatter["category"][] = [
   "factory",
   "construction",
   "civil",
+  "driver",
   "market",
 ];
 
@@ -23,6 +24,8 @@ const CATEGORY_DESCRIPTIONS: Record<PostFrontmatter["category"], string> = {
     "建設業界への転職情報。施工管理・大工・電気工事・設備工事など建設現場のリアルをお届けします。",
   civil:
     "土木工事業界への転職情報。道路・橋梁・トンネル・河川など公共インフラを支える仕事の魅力を紹介します。",
+  driver:
+    "トラック運転手・配送ドライバーへの転職情報。年収と手取り、大型免許の費用、地場と長距離の違い、仕事のきつさを公的なデータをもとに紹介します。",
   market:
     "現場仕事の転職市場レポート。求人倍率・賃金動向・地域別の動きなど、最新の市場データをお届けします。",
 };
@@ -52,6 +55,7 @@ const CATEGORY_TITLES: Record<PostFrontmatter["category"], string> = {
   factory: "工場の転職情報",
   construction: "建設業の転職情報",
   civil: "土木の転職情報",
+  driver: "ドライバーの転職情報",
   market: "転職市場レポート",
 };
 
@@ -70,6 +74,7 @@ export default async function CategoryPage({ params }: Props) {
     factory: "🏭",
     construction: "🏗️",
     civil: "🚧",
+    driver: "🚚",
     market: "📈",
   };
 

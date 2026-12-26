@@ -12,6 +12,7 @@ const CATEGORY_THUMBS = {
   factory: { icon: "🏭", gradient: "from-blue-100 to-blue-200" },
   construction: { icon: "🏗️", gradient: "from-orange-100 to-orange-200" },
   civil: { icon: "🚧", gradient: "from-green-100 to-green-200" },
+  driver: { icon: "🚚", gradient: "from-teal-100 to-teal-200" },
   market: { icon: "📈", gradient: "from-purple-100 to-purple-200" },
 } as const;
 
@@ -152,9 +153,9 @@ export default function HomePage() {
           image="/images/sections/section-category.jpg"
           position="50% 70%"
           title="カテゴリーから探す"
-          sub="工場・建設業・土木・転職市場の4つの分野から記事を探せます"
+          sub="工場・建設業・土木・ドライバー・転職市場の5つの分野から記事を探せます"
         />
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
           {(
             [
               {
@@ -173,18 +174,25 @@ export default function HomePage() {
                 desc: "道路・橋梁・トンネルなど土木工事の仕事と転職情報",
               },
               {
+                cat: "driver" as const,
+                icon: "🚚",
+                desc: "トラック・配送の年収、大型免許、働き方の転職情報",
+              },
+              {
                 cat: "market" as const,
                 icon: "📈",
                 desc: "求人倍率・賃金・地域別動向など転職市場の最新レポート",
               },
             ] as const
-          ).map(({ cat, icon, desc }) => {
+          ).map(({ cat, icon, desc }, i) => {
             const { bg, text, border } = CATEGORY_COLORS[cat];
             return (
               <Link
                 key={cat}
                 href={`/categories/${cat}`}
-                className="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow"
+                className={`group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow ${
+                  i < 3 ? "lg:col-span-2" : i === 3 ? "lg:col-span-3" : "sm:col-span-2 lg:col-span-3"
+                }`}
               >
                 <div
                   className={`flex items-center gap-2.5 px-5 py-3 border-b ${bg} ${border}`}

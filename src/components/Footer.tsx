@@ -17,14 +17,14 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-sm text-gray-400 leading-relaxed">
-              工場・建設業・土木業界への転職を考えている方向けの情報ブログです。
+              工場・建設業・土木・ドライバーへの転職を考えている方向けの情報ブログです。
             </p>
           </div>
 
           <div>
             <h3 className="text-white font-semibold mb-3 text-sm">カテゴリー</h3>
             <ul className="space-y-2">
-              {(["factory", "construction", "civil"] as const).map((cat) => (
+              {(["factory", "construction", "civil", "driver", "market"] as const).map((cat) => (
                 <li key={cat}>
                   <Link
                     href={`/categories/${cat}`}

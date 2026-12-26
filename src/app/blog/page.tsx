@@ -6,7 +6,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   alternates: { canonical: "/blog" },
   title: "記事一覧",
-  description: "工場・建設業・土木業界の転職情報記事一覧",
+  description: "工場・建設業・土木・ドライバーの転職情報記事一覧",
 };
 
 export default function BlogPage() {
@@ -24,7 +24,7 @@ export default function BlogPage() {
       {/* Category filter links */}
       <div className="flex flex-wrap gap-2 mb-8">
         <span className="text-sm text-gray-500 self-center mr-1">カテゴリー:</span>
-        {(["factory", "construction", "civil"] as const).map((cat) => (
+        {(["factory", "construction", "civil", "driver", "market"] as const).map((cat) => (
           <Link
             key={cat}
             href={`/categories/${cat}`}
