@@ -91,6 +91,8 @@ tags: [年末年始, 休み, 建設業, 工場]
 
 2026〜2027年の年末年始は、12月29日〜1月3日の6連休が基本で、12月28日を休む会社なら9連休です。建設現場は工程で、工場は会社カレンダーで休みが決まり、年末が忙しい職場では休みが短くなりがちです。まずは今日、自分の職場の年内最終日と仕事始めの日を確認しておきましょう。
 
+仕事始めの朝礼で話す内容に迷ったら、[そのまま使える挨拶と安全の例文7つ](/blog/construction/shigoto-hajime-chorei-2027)をどうぞ。1月の予定は[1月の準備特集2027](/blog/market/january-junbi-tokushu-2027)にまとめています。
+
 ---
 
 **出典・参考(2026年11月30日時点)**: [行政機関の休日に関する法律(e-Gov法令検索)](https://laws.e-gov.go.jp/law/363AC0000000091)、[厚生労働省「法定労働時間と割増賃金について」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/roudouzikan/index.html)、[中央労働災害防止協会「年末年始無災害運動」](https://www.jisha.or.jp/info/campaign/musaigai/)。休みの日程は各社・各現場の発表をご確認ください。

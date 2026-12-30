@@ -102,6 +102,8 @@ tags: [退職, 年末年始, 仕事始め, 失業保険, 住民税, 2027年]
 
 年末年始の休みの目安は[建設業・工場の年末年始休み2026-2027](/blog/construction/nenmatsu-nenshi-yasumi-2026)、ハローワークの年末年始の開庁日は[ハローワークの年末年始2026-2027](/blog/market/hellowork-nenmatsu-nenshi-2026)へ。
 
+1月に次の会社へ移る人の年末調整・源泉徴収票・住民税は[1月に転職する人の税金の手続き](/blog/market/ichigatsu-tensyoku-zeikin-2027)で解説しています。
+
 ### 出典
 
 - [民法(e-Gov法令検索)](https://laws.e-gov.go.jp/law/129AC0000000089) 第627条・第628条

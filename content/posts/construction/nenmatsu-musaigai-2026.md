@@ -118,6 +118,8 @@ tags: [年末年始, 安全対策, 労働災害, 仕事納め, 建設現場, 工
 
 12月にやっておきたいことは、[12月の準備特集2026](/blog/market/december-junbi-tokushu-2026)に1ページでまとめています。
 
+仕事始めの日は、[朝礼の例文と作業前の点検の一覧](/blog/construction/shigoto-hajime-chorei-2027)も使ってください。
+
 ---
 
 **出典・参考(2026年11月26日時点)**: [中央労働災害防止協会「年末年始無災害運動」](https://www.jisha.or.jp/info/campaign/musaigai/)・[実施要領](https://www.jisha.or.jp/info/campaign/musaigai/youryou.html)(令和8年度、2026年11月18日発表)、[厚生労働省「令和7年の労働災害発生状況を公表」](https://www.mhlw.go.jp/stf/newpage_73382.html)(2026年5月27日)(別表「令和7年における労働災害発生状況(確定値)」)。

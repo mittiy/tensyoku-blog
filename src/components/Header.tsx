@@ -23,36 +23,36 @@ export default function Header() {
               href="/blog"
               className="flex items-center gap-1.5 px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold whitespace-nowrap text-white bg-gradient-to-b from-orange-500 to-orange-600 rounded-full shadow-sm hover:from-orange-600 hover:to-orange-700 hover:shadow transition-all"
             >
-              <span aria-hidden className="hidden sm:inline">📰</span>
+              <span aria-hidden className="hidden lg:inline">📰</span>
               記事一覧
             </Link>
             <Link
               href="/rirekisho"
               className="flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm font-semibold whitespace-nowrap text-orange-700 bg-orange-50 border border-orange-300 rounded-full hover:bg-orange-100 hover:border-orange-400 hover:shadow-sm transition-all"
             >
-              <span aria-hidden className="hidden sm:inline">📝</span>
-              履歴書<span className="hidden sm:inline">作成</span>
+              <span aria-hidden className="hidden lg:inline">📝</span>
+              履歴書<span className="hidden lg:inline">作成</span>
             </Link>
             <Link
               href="/tedori"
               className="flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm font-semibold whitespace-nowrap text-emerald-700 bg-emerald-50 border border-emerald-300 rounded-full hover:bg-emerald-100 hover:border-emerald-400 hover:shadow-sm transition-all"
             >
-              <span aria-hidden className="hidden sm:inline">💴</span>
-              手取り<span className="hidden sm:inline">計算</span>
+              <span aria-hidden className="hidden lg:inline">💴</span>
+              手取り<span className="hidden lg:inline">計算</span>
             </Link>
             <Link
               href="/shikaku"
               className="hidden sm:flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm font-medium whitespace-nowrap text-gray-600 bg-white border border-gray-200 rounded-full hover:text-orange-600 hover:border-orange-300 hover:bg-orange-50 hover:shadow-sm transition-all"
             >
-              <span aria-hidden className="hidden sm:inline">🎓</span>
-              資格<span className="hidden sm:inline">ガイド</span>
+              <span aria-hidden className="hidden lg:inline">🎓</span>
+              資格<span className="hidden lg:inline">ガイド</span>
             </Link>
             <Link
               href="/nenshu"
               className="hidden sm:flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm font-medium whitespace-nowrap text-gray-600 bg-white border border-gray-200 rounded-full hover:text-orange-600 hover:border-orange-300 hover:bg-orange-50 hover:shadow-sm transition-all"
             >
-              <span aria-hidden className="hidden sm:inline">💰</span>
-              年収<span className="hidden sm:inline">ガイド</span>
+              <span aria-hidden className="hidden lg:inline">💰</span>
+              年収<span className="hidden lg:inline">ガイド</span>
             </Link>
             {(["factory", "construction", "civil", "driver", "market"] as const).map((cat) => (
               <Link

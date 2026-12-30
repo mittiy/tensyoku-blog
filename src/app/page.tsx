@@ -88,19 +88,19 @@ export default function HomePage() {
       {/* 季節の特集(時期が過ぎたら差し替え) */}
       <section className="max-w-5xl mx-auto px-4 pt-6">
         <Link
-          href="/blog/market/december-junbi-tokushu-2026"
+          href="/blog/market/january-junbi-tokushu-2027"
           className="group flex flex-col sm:flex-row items-start sm:items-center gap-4 rounded-2xl border-2 border-sky-200 bg-gradient-to-r from-sky-50 to-white p-5 sm:p-6 hover:border-sky-400 hover:shadow-md transition-all"
         >
-          <div className="text-4xl">❄️</div>
+          <div className="text-4xl">🎍</div>
           <div className="min-w-0 flex-1">
             <div className="inline-block bg-sky-600 text-white text-[11px] font-bold px-2 py-0.5 rounded-full mb-1.5">
               特集
             </div>
             <h2 className="font-bold text-lg sm:text-xl text-gray-900 mb-1">
-              12月・年末年始特集2026
+              1月の準備特集2027
             </h2>
             <p className="text-sm text-gray-600 leading-relaxed">
-              年末年始の休み、正月に出勤した日の割増、日給制の1月の給料、短期バイトの探し方と税金まで。冬の現場の安全・年末調整・1月からの転職準備と、12月〜3月の日付カレンダー付き。
+              仕事始めの朝礼の例文、年明けの求人の動き、1月に転職する人の税金、施工管理技士の2027年の試験日まで。1月〜3月の日付カレンダー付き。
             </p>
           </div>
           <span className="shrink-0 text-sm font-semibold text-sky-700 group-hover:text-sky-800">
