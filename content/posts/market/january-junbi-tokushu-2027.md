@@ -28,10 +28,10 @@ tags: [1月, 仕事始め, 準備特集, 転職時期, 資格, 2027年]
 | 1月15日(金) | 年末年始無災害運動の最終日 | [年末年始無災害運動](/blog/construction/nenmatsu-musaigai-2026) |
 | 2月5日〜26日 | 2級建築・電気工事施工管理の申込(前期) | [施工管理技士の試験日2027](/blog/construction/sekokan-shiken-nittei-2027) |
 | 2月12日〜3月1日 | 第一種電気工事士の申込(上期) | 同上 |
-| 2月16日〜3月15日 | 所得税の確定申告 | [一人親方の準備リスト](/blog/construction/hitorioyakata-nenmatsu-junbi-2026) |
+| 2月16日〜3月15日 | 所得税の確定申告 | [一人親方の確定申告2027](/blog/construction/hitorioyakata-kakutei-shinkoku-2027) |
 | 3月3日〜17日 | 2級土木・管工事などの施工管理の申込(前期) | [施工管理技士の試験日2027](/blog/construction/sekokan-shiken-nittei-2027) |
 | 3月15日〜4月5日 | 第二種電気工事士の申込(上期) | 同上 |
-| 3月31日(水) | 個人事業者の消費税の申告期限 | [一人親方の準備リスト](/blog/construction/hitorioyakata-nenmatsu-junbi-2026) |
+| 3月31日(水) | 個人事業者の消費税の申告期限 | [一人親方の確定申告2027](/blog/construction/hitorioyakata-kakutei-shinkoku-2027) |
 
 出典: 国土交通省、電気技術者試験センター、国税庁、中央労働災害防止協会の発表をもとに作成。正式な日程は各機関の案内をご確認ください
 
